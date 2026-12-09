@@ -11,6 +11,7 @@ Data engineering, credit and finance analysis, and AI automation with evals. I b
 
 - **[cre-credit-risk](https://github.com/ZacharyChai/cre-credit-risk)**: how much of a $1.6B 2017-vintage CMBS pool cannot refinance into its 2027 maturities? **44.6%** sits at Elevated or Acute risk on pro-forma DSCR at estimated takeout rates. A [live app](https://cre-credit-risk.streamlit.app/) runs the same logic on any uploaded loan tape.
 - **[supply-chain-diversion-risk](https://github.com/ZacharyChai/supply-chain-diversion-risk)**: a diversion screen on Singapore and Hong Kong semiconductor trade, built on UN Comtrade flows and the US export-control timeline. One flag held up: China's share of Hong Kong's re-exports of chip-making equipment rose from **58% to 91%**. Two Singapore flags scored the same on the screen but did not survive rule-out to the same degree.
+- **[ercot-bess-dispatch](https://github.com/ZacharyChai/ercot-bess-dispatch)**: a daily linear program schedules a 100 MW / 200 MWh battery at two ERCOT hubs, January 2023 to November 2026. After the RTC+B market change the day-ahead schedule's capture rate moved less than it did at placebo dates, a null. The naive real-time strategy's capture rate fell by more than any placebo move.
 
 ### AI automation
 
